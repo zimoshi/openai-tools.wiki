@@ -1,0 +1,1 @@
+<div align="center">© 2025 <a href="https://github.com/zimoshi">zimoshi</a>. All rights reserved.<br>Thank you for reading the wiki!</div>
